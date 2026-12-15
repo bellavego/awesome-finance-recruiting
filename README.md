@@ -20,6 +20,11 @@ Updated daily from employers' own career sites.
 - [Quant, Trading and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs) - Prop shops, multi-managers and bank desks.
 - [Real Estate Finance Jobs](https://github.com/bellavego/real-estate-finance-jobs) - Acquisitions, debt and capital markets.
 - [1L and 2L Summer Associate Programs](https://github.com/bellavego/law-summer-associate-2027) - Law student programs.
+- [New York Finance Jobs](https://github.com/bellavego/nyc-finance-jobs) - Every open finance role in NYC.
+- [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) - Trading firms, banks and asset managers in Chicago.
+- [Boston Finance Jobs](https://github.com/bellavego/boston-finance-jobs) - Asset managers, PE and banks in Boston.
+- [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) - Asset managers, PE, private credit and fund roles.
+- [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) - Associate roles by practice group.
 - [Paralegal Jobs, No JD Required](https://github.com/bellavego/paralegal-jobs-no-jd) - Legal roles open to undergrads.
 - [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=awesome) - Searchable board behind the lists above, tagged by class year and experience, with alerts.
 
