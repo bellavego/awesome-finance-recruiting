@@ -26,6 +26,12 @@ Updated daily from employers' own career sites.
 - [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) - Asset managers, PE, private credit and fund roles.
 - [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) - Associate roles by practice group.
 - [Paralegal Jobs, No JD Required](https://github.com/bellavego/paralegal-jobs-no-jd) - Legal roles open to undergrads.
+- [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) - Paralegal, clerk and attorney roles at Florida firms.
+- [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) - AML, KYC, privacy and regulatory roles.
+- [Equity Research Jobs](https://github.com/bellavego/equity-research-jobs) - Research associate and analyst roles.
+- [Summer 2027 Finance and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) - Summer 2027 programs still open.
+- [California Finance Jobs](https://github.com/bellavego/california-finance-jobs) - LA, San Francisco and the rest of California.
+- [Texas Finance Jobs](https://github.com/bellavego/texas-finance-jobs) - Dallas, Houston and Austin.
 - [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=awesome) - Searchable board behind the lists above, tagged by class year and experience, with alerts.
 
 ## Recruiting timelines
