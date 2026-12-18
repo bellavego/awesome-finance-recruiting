@@ -27,6 +27,11 @@ Updated daily from employers' own career sites.
 - [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) - Associate roles by practice group.
 - [Paralegal Jobs, No JD Required](https://github.com/bellavego/paralegal-jobs-no-jd) - Legal roles open to undergrads.
 - [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) - Paralegal, clerk and attorney roles at Florida firms.
+- [New York Law Jobs](https://github.com/bellavego/nyc-law-jobs) - Associates, paralegals and in-house roles in NYC.
+- [California Law Jobs](https://github.com/bellavego/california-law-jobs) - LA, San Francisco, San Diego and Irvine.
+- [Texas Law Jobs](https://github.com/bellavego/texas-law-jobs) - Dallas, Houston, Austin and San Antonio.
+- [Chicago Law Jobs](https://github.com/bellavego/chicago-law-jobs) - Law firm and in-house roles in Chicago.
+- [Washington DC Law Jobs](https://github.com/bellavego/dc-law-jobs) - Regulatory, government practice and firm roles in DC.
 - [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) - AML, KYC, privacy and regulatory roles.
 - [Equity Research Jobs](https://github.com/bellavego/equity-research-jobs) - Research associate and analyst roles.
 - [Summer 2027 Finance and Law Internships](https://github.com/bellavego/summer-2027-internships-finance-law) - Summer 2027 programs still open.
