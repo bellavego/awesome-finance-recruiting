@@ -24,6 +24,11 @@ Updated daily from employers' own career sites.
 - [Chicago Finance Jobs](https://github.com/bellavego/chicago-finance-jobs) - Trading firms, banks and asset managers in Chicago.
 - [Boston Finance Jobs](https://github.com/bellavego/boston-finance-jobs) - Asset managers, PE and banks in Boston.
 - [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) - Asset managers, PE, private credit and fund roles.
+- [Private Equity Jobs](https://github.com/bellavego/private-equity-jobs) - Buyout, growth and secondaries roles.
+- [Private Credit Jobs](https://github.com/bellavego/private-credit-jobs) - Direct lending and credit investing roles.
+- [Sales and Trading Jobs](https://github.com/bellavego/sales-and-trading-jobs) - Bank trading floors and broker-dealers.
+- [In-House Legal Jobs](https://github.com/bellavego/in-house-legal-jobs) - Counsel and legal ops roles at companies.
+- [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) - Legal roles for students and new grads.
 - [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs) - Associate roles by practice group.
 - [Paralegal Jobs, No JD Required](https://github.com/bellavego/paralegal-jobs-no-jd) - Legal roles open to undergrads.
 - [Florida Legal Jobs](https://github.com/bellavego/florida-legal-jobs) - Paralegal, clerk and attorney roles at Florida firms.
